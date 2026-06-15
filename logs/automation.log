@@ -1,0 +1,48 @@
+2026-06-14 19:42:25 [main] INFO  api.test.UserTest - ************User creation started************
+2026-06-14 19:42:28 [main] INFO  api.test.UserTest - ************User created successfully***********
+2026-06-14 19:42:28 [main] INFO  api.test.UserTest - ************Reading User************
+2026-06-14 19:42:29 [main] INFO  api.test.UserTest - ************User displayed************
+2026-06-14 19:42:29 [main] INFO  api.test.UserTest - ************User updation started************
+2026-06-14 19:42:30 [main] INFO  api.test.UserTest - ************User updated ************
+2026-06-14 19:42:30 [main] INFO  api.test.UserTest - ************User deletion started************
+2026-06-14 19:42:31 [main] INFO  api.test.UserTest - ************User deleted ************
+2026-06-14 19:42:31 [main] INFO  api.test.PetTest - *************** Create Pet Started***********
+2026-06-14 19:42:33 [main] INFO  api.test.PetTest - *************** Pet created successfully ***********
+2026-06-14 19:42:33 [main] INFO  api.test.PetTest - *************** Getting Pet Started***********
+2026-06-14 19:42:34 [main] INFO  api.test.PetTest - ***************Pet is Displayed*************
+2026-06-14 19:42:34 [main] INFO  api.test.PetTest - *************** Pet update Started***********
+2026-06-14 19:42:36 [main] INFO  api.test.PetTest - *************** Pet updated successfully***********
+2026-06-14 19:42:36 [main] INFO  api.test.PetTest - *************** Pet delete Started***********
+2026-06-14 19:42:37 [main] INFO  api.test.PetTest - *************** Pet deleted ***********
+2026-06-14 19:45:19 [main] INFO  api.test.PetTest - *************** Create Pet Started***********
+2026-06-14 19:45:21 [main] INFO  api.test.PetTest - *************** Pet created successfully ***********
+2026-06-14 19:45:21 [main] INFO  api.test.PetTest - *************** Getting Pet Started***********
+2026-06-14 19:45:22 [main] INFO  api.test.PetTest - ***************Pet is Displayed*************
+2026-06-14 19:45:22 [main] INFO  api.test.PetTest - *************** Pet update Started***********
+2026-06-14 19:45:24 [main] INFO  api.test.PetTest - *************** Pet updated successfully***********
+2026-06-14 19:45:24 [main] INFO  api.test.PetTest - *************** Pet delete Started***********
+2026-06-14 19:45:25 [main] INFO  api.test.PetTest - *************** Pet deleted ***********
+2026-06-14 19:45:25 [main] INFO  api.test.UserTest - ************User creation started************
+2026-06-14 19:45:27 [main] INFO  api.test.UserTest - ************User created successfully***********
+2026-06-14 19:45:27 [main] INFO  api.test.UserTest - ************Reading User************
+2026-06-14 19:45:28 [main] INFO  api.test.UserTest - ************User displayed************
+2026-06-14 19:45:28 [main] INFO  api.test.UserTest - ************User updation started************
+2026-06-14 19:45:29 [main] INFO  api.test.UserTest - ************User updated ************
+2026-06-14 19:45:29 [main] INFO  api.test.UserTest - ************User deletion started************
+2026-06-14 19:45:32 [main] INFO  api.test.UserTest - ************User deleted ************
+2026-06-14 19:47:06 [main] INFO  api.test.PetTest - *************** Create Pet Started***********
+2026-06-14 19:47:09 [main] INFO  api.test.PetTest - *************** Pet created successfully ***********
+2026-06-14 19:47:09 [main] INFO  api.test.PetTest - *************** Getting Pet Started***********
+2026-06-14 19:47:10 [main] INFO  api.test.PetTest - ***************Pet is Displayed*************
+2026-06-14 19:47:10 [main] INFO  api.test.PetTest - *************** Pet update Started***********
+2026-06-14 19:47:11 [main] INFO  api.test.PetTest - *************** Pet updated successfully***********
+2026-06-14 19:47:11 [main] INFO  api.test.PetTest - *************** Pet delete Started***********
+2026-06-14 19:47:12 [main] INFO  api.test.PetTest - *************** Pet deleted ***********
+2026-06-14 19:47:12 [main] INFO  api.test.UserTest - ************User creation started************
+2026-06-14 19:47:14 [main] INFO  api.test.UserTest - ************User created successfully***********
+2026-06-14 19:47:14 [main] INFO  api.test.UserTest - ************Reading User************
+2026-06-14 19:47:15 [main] INFO  api.test.UserTest - ************User displayed************
+2026-06-14 19:47:15 [main] INFO  api.test.UserTest - ************User updation started************
+2026-06-14 19:47:17 [main] INFO  api.test.UserTest - ************User updated ************
+2026-06-14 19:47:17 [main] INFO  api.test.UserTest - ************User deletion started************
+2026-06-14 19:47:18 [main] INFO  api.test.UserTest - ************User deleted ************
